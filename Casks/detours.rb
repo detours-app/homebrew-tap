@@ -4,7 +4,7 @@ cask "detours" do
 
   url "https://github.com/detours-app/detours/releases/download/v#{version}/Detours-#{version}.dmg"
   name "Detours File Manager"
-  desc "Keyboard-first file manager with two panes, tabs, previews and SSH servers"
+  desc "Keyboard-first file manager with two panes, tabs, previews and SSH server access"
   homepage "https://detours-app.github.io/detours/"
 
   auto_updates true
