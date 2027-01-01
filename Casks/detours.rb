@@ -1,6 +1,6 @@
 cask "detours" do
-  version "1.23.2"
-  sha256 "c7ec8aaec4df16127ce551e11e71047b461bf7dd269e608100cb9747310bdea7"
+  version "1.23.3"
+  sha256 "aa4045e36d489f1af1dc81c1bad6a7bb18af99e07ec7cf726540e127f0507954"
 
   url "https://github.com/detours-app/detours/releases/download/v#{version}/Detours-#{version}.dmg"
   name "Detours File Manager"
